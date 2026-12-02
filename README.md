@@ -37,3 +37,7 @@ This repository is private. Arrange accessible student distribution or explicit 
 George's full course, [Excel with Copilot: AI-Driven Data Analysis](https://www.linkedin.com/learning/excel-with-copilot-ai-driven-data-analysis/welcome-to-copilot-and-ai-powered-excel), is free and requires no account.
 
 Microsoft references: [tables](https://support.microsoft.com/en-us/excel/get-started/create-and-format-tables), [calculated columns](https://support.microsoft.com/en-us/excel/use-calculated-columns-in-a-table-in-excel-for-the-web), [PivotTables and recommendations](https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data), [desktop analysis tools and applicable versions](https://support.microsoft.com/en-us/excel/use-pivottables-and-other-business-intelligence-tools-to-analyze-your-data), [Analyze Data](https://support.microsoft.com/en-us/excel/analyze-data-in-excel), and [Power Query availability](https://support.microsoft.com/en-us/excel/power-query-data-sources-in-excel-versions). Checked December 2, 2026.
+
+## Thank you
+
+[stringfestanalytics.com](https://stringfestanalytics.com) · [george@stringfestanalytics.com](mailto:george@stringfestanalytics.com) · [linkedin.com/in/gjmount](https://www.linkedin.com/in/gjmount)
